@@ -1,0 +1,35 @@
+"""Game constants and palette."""
+
+SCREEN_W = 960
+SCREEN_H = 540
+FPS = 60
+TITLE = "Super Plumber Adventure"
+
+TILE = 40
+
+# Physics
+GRAVITY = 0.55
+MAX_FALL = 14
+MOVE_ACCEL = 0.65
+MAX_SPEED = 6
+FRICTION = 0.82
+JUMP_VEL = -13.5
+JUMP_CUT = 0.45
+
+# Colors (Mario-inspired)
+SKY = (92, 148, 252)
+GROUND = (194, 112, 48)
+BRICK = (178, 76, 38)
+BLOCK = (218, 140, 58)
+PIPE = (32, 140, 48)
+PIPE_DARK = (20, 100, 32)
+COIN = (255, 210, 48)
+MARIO_RED = (220, 40, 40)
+MARIO_BLUE = (32, 64, 200)
+MARIO_SKIN = (255, 190, 140)
+GOOMBA = (160, 90, 40)
+GOOMBA_DARK = (110, 55, 25)
+FLAG = (40, 180, 60)
+FLAG_POLE = (240, 240, 240)
+HUD = (255, 255, 255)
+CLOUD = (255, 255, 255)
